@@ -1,0 +1,7 @@
+*{margin:0px; padding: 0px;}
+.padre{ background-color: aqua; padding: 5px; margin: 5px; height: 550px;}
+.titulo{ margin: 5px; height: 15% ; background-color: bisque; }
+.titulo li{display: inline; text-decoration: NONE; }
+.content{ background-color: bisque ; margin: 5px; height: 70%}
+.pie{ background-color: bisque ; margin: 5px; height: 10%;}
+img{height: 50%;}
